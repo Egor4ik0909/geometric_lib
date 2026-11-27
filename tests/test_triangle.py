@@ -1,7 +1,5 @@
 import unittest
-
 import triangle
-
 
 class TriangleTestCase(unittest.TestCase):
     def test_area(self):
@@ -32,8 +30,8 @@ class TriangleTestCase(unittest.TestCase):
 
     def test_large_numbers(self):
         value = 1_000_000
-        self.assertEqual(triangle.area(value, value), 500_000_000_000.0)
-        self.assertEqual(triangle.perimeter(value, value, value), 3_000_000)
+        self.assertEqual(triangle.area(value, value), 500000000000.0)
+        self.assertEqual(triangle.perimeter(value, value, value), 3000000)
 
     def test_none_input(self):
         with self.assertRaises(TypeError):

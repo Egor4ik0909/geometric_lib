@@ -1,7 +1,5 @@
 import unittest
-
 import square
-
 
 class SquareTestCase(unittest.TestCase):
     def test_area(self):

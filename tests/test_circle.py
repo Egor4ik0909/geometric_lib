@@ -1,8 +1,5 @@
-import math
 import unittest
-
 import circle
-
 
 class CircleTestCase(unittest.TestCase):
     def test_area(self):
@@ -32,9 +29,9 @@ class CircleTestCase(unittest.TestCase):
         self.assertAlmostEqual(circle.perimeter(-5), -31.41592653589793)
 
     def test_large_numbers(self):
-        r = 1_000_000
-        self.assertAlmostEqual(circle.area(r), math.pi * r * r)
-        self.assertAlmostEqual(circle.perimeter(r), 2 * math.pi * r)
+        r = 1000000
+        self.assertAlmostEqual(circle.area(r), 3141592653589.793)
+        self.assertAlmostEqual(circle.perimeter(r), 6283185.307179586)
 
     def test_none_input(self):
         with self.assertRaises(TypeError):
